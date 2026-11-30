@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elijah Kelley, web and e-commerce designer</title>
+<meta name="description" content="Mobile-first product pages and landing pages by Elijah Kelley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5F3;--surface:#FFFFFF;--ink:#13201B;--muted:#4C5D56;--line:#D5DEDA;--accent:#1B6B50;--accent-ink:#FFFFFF;--frame:#13201B;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1613;--surface:#16211D;--ink:#E9F0EC;--muted:#A5B5AE;--line:#2A3A34;--accent:#7FD3AF;--accent-ink:#0E1613;--frame:#2A3A34;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0}
+.top .name{font-weight:700;letter-spacing:-0.01em}
+.top nav{display:flex;gap:20px;flex-wrap:wrap}
+.top nav a{color:var(--ink);font-weight:500}
+.intro{padding:44px 0 56px}
+.intro h1{font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.02;letter-spacing:-0.035em;font-weight:700;margin:0 0 20px;max-width:15ch}
+.intro p{font-size:1.15rem;color:var(--muted);max-width:52ch;margin:0}
+.case{padding:56px 0;border-top:1px solid var(--line)}
+.case-head{margin-bottom:28px}
+.case-head h2{font-size:clamp(1.7rem,4.4vw,2.5rem);line-height:1.08;letter-spacing:-0.025em;margin:0 0 8px;font-weight:700}
+.case-head .meta{color:var(--muted);margin:0}
+.case-body{display:grid;gap:36px}
+@media (min-width:860px){.case-body{grid-template-columns:320px 1fr;gap:64px;align-items:start}}
+.phone{margin:0 auto;width:min(320px,100%);background:var(--frame);border-radius:38px;padding:10px}
+.phone .screen{aspect-ratio:390/780;border-radius:29px;overflow-y:auto;overflow-x:hidden;background:var(--surface)}
+.phone figcaption,.wide figcaption{color:var(--muted);font-size:.9rem;text-align:center;padding:10px 6px 2px}
+.phone figcaption{color:#C9D6D0}
+.wide{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
+.wide .screen{max-height:420px;overflow-y:auto;border-radius:8px}
+.missing{display:none}
+.case-body:has(.missing){grid-template-columns:1fr}
+.notes h3{font-size:1.05rem;margin:0 0 4px;font-weight:700}
+.notes p{margin:0 0 22px;max-width:60ch}
+.notes .lead{font-size:1.15rem;margin-bottom:28px}
+.notes .fine{color:var(--muted);font-size:.95rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none;padding:13px 22px;border-radius:999px;margin-top:4px}
+.btn:hover{filter:brightness(1.08)}
+.more{display:grid;gap:18px;margin-top:36px}
+@media (min-width:760px){.more{grid-template-columns:1fr 1.6fr 1fr}}
+.tools{padding:56px 0;border-top:1px solid var(--line)}
+.tools h2,.contact h2{font-size:1.5rem;letter-spacing:-0.02em;margin:0 0 12px}
+.tools p{max-width:60ch;margin:0 0 10px}
+.contact{padding:56px 0 72px;border-top:1px solid var(--line)}
+.contact p{margin:0 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="name">Elijah Kelley</div>
+  <nav aria-label="Contact links">
+    <a href="mailto:ElijahKelley47@yahoo.com">Email</a>
+    <a href="https://www.linkedin.com/in/elijah-kelley-839350189">LinkedIn</a>
+  </nav>
+</header>
+<main>
+<section class="intro">
+  <h1>I design shopping pages for the phone first.</h1>
+  <p>Product pages and landing pages that match the ad, make the offer clear and keep the button within reach of a thumb. I work in Figma and Shopify, and I use AI tools to get from direction to a finished page quickly.</p>
+</section>
+<article class="case" id="hellonutra">
+  <div class="case-head">
+    <h2>A shorter landing page for HelloNutra’s paid traffic</h2>
+    <p class="meta">Unsolicited concept, November 2026. Design and structure are mine. Photos and video stills belong to HelloNutra.</p>
+  </div>
+  <div class="case-body">
+    <figure class="phone">
+      <div class="screen" tabindex="0"><img src="images/hellonutra-mobile.png" alt="Mobile landing page concept for HelloNutra, from the headline down to the add to cart bar" onerror="this.closest('figure').classList.add('missing')"></div>
+      <figcaption>Scroll inside the phone</figcaption>
+    </figure>
+    <div class="notes">
+      <p class="lead">Their product page answers every question for every visitor. Someone who taps one ad needs a page that continues that one message, so I designed that page.</p>
+      <h3>What I noticed</h3>
+      <p>The homepage offers $29.99 and the product page says $39 a month. The buy box lists two full welcome kits above the button. The page is long for a first-time visitor on a phone.</p>
+      <h3>What I changed</h3>
+      <p>The headline repeats the ad. One price appears in the hero, the buy box and the bottom bar. The study result sits above the reviews. Each plan is one line. The page is about a third as long.</p>
+      <h3>What I’d test first</h3>
+      <p>A second buy box that leads with $1.39 a day and a three-way plan toggle. The question is whether a small daily price moves more people to the 3-month plan.</p>
+      <h3>How I’d measure it</h3>
+      <p>Add-to-cart rate and the share of 3-month plans, compared by ad set over two weeks.</p>
+      <p class="fine">One deliberate change: buttons use the brand’s deeper pink so white text is easier to read. I haven’t seen HelloNutra’s analytics, so this is a hypothesis to test, not a fix.</p>
+      <a class="btn" href="https://www.figma.com/design/fjmJtjY8tn2PuNGsKMagrm/">Open the Figma file</a>
+    </div>
+  </div>
+  <div class="more">
+    <figure class="wide">
+      <div class="screen" tabindex="0"><img src="images/hellonutra-tablet.png" alt="Tablet version of the HelloNutra landing page concept" onerror="this.closest('figure').classList.add('missing')"></div>
+      <figcaption>Tablet</figcaption>
+    </figure>
+    <figure class="wide">
+      <div class="screen" tabindex="0"><img src="images/hellonutra-desktop.png" alt="Desktop version of the HelloNutra landing page concept" onerror="this.closest('figure').classList.add('missing')"></div>
+      <figcaption>Desktop</figcaption>
+    </figure>
+    <figure class="wide">
+      <div class="screen" tabindex="0"><img src="images/hellonutra-buybox-b.png" alt="Second buy box version that leads with the price per day" onerror="this.closest('figure').classList.add('missing')"></div>
+      <figcaption>Buy box, test version</figcaption>
+    </figure>
+  </div>
+</article>
+<article class="case" id="financial-issues">
+  <div class="case-head">
+    <h2>Station landing page for Financial Issues</h2>
+    <p class="meta">Live since November 2026. I designed and built it.</p>
+  </div>
+  <div class="case-body">
+    <figure class="phone">
+      <div class="screen" tabindex="0"><img src="images/fism-mobile.png" alt="Mobile view of the Financial Issues station landing page" onerror="this.closest('figure').classList.add('missing')"></div>
+      <figcaption>Scroll inside the phone</figcaption>
+    </figure>
+    <div class="notes">
+      <p class="lead">Radio and TV station managers reach this page by scanning a QR code on a printed media kit, so nearly all of them arrive on a phone.</p>
+      <h3>The problem</h3>
+      <p>The page they landed on didn’t lead with the two shows a station would carry.</p>
+      <h3>What I did</h3>
+      <p>I rebuilt the page around the two flagship shows, Financial Issues Live and Stewardship Today. I kept the site’s header and footer so it reads as part of the main site. I built it as a separate page and swapped it in only after leadership signed off.</p>
+      <h3>Result</h3>
+      <p>Leadership approved the new page and it replaced the original.</p>
+      <p class="fine">FinancialIssues.org serves 157,000 active users, up 46% year over year. I design and build its pages, including the landing pages for its paid campaigns.</p>
+      <a class="btn" href="https://financialissues.org/fismdemo/">See the live page</a>
+    </div>
+  </div>
+</article>
+<article class="case" id="good-fruit">
+  <div class="case-head">
+    <h2>Good Fruit Apparel, my own Shopify brand</h2>
+    <p class="meta">Founder and designer, 2023. The store is now closed.</p>
+  </div>
+  <div class="case-body">
+    <figure class="phone">
+      <div class="screen" tabindex="0"><img src="images/goodfruit-1.jpg" alt="Good Fruit Apparel product photography" onerror="this.closest('figure').classList.add('missing')"></div>
+      <figcaption>Product photography</figcaption>
+    </figure>
+    <div class="notes">
+      <p class="lead">I founded a Christian apparel brand and ran it end to end on Shopify.</p>
+      <h3>What I built</h3>
+      <p>The storefront, product pages, checkout, subscriptions and campaign pages. I also shot the product photography and handled the branding and marketing.</p>
+    </div>
+  </div>
+</article>
+<section class="tools">
+  <h2>How I work</h2>
+  <p>Figma for design. Shopify, WordPress and WooCommerce for building. Photoshop for images.</p>
+  <p>I use Claude Code, ChatGPT and Higgsfield every day to explore layouts, generate imagery and produce variations for testing. The judgment about what ships is mine.</p>
+</section>
+</main>
+<footer class="contact">
+  <h2>Get in touch</h2>
+  <p><a href="mailto:ElijahKelley47@yahoo.com">ElijahKelley47@yahoo.com</a></p>
+</footer>
+</div>
+</body>
+</html>
